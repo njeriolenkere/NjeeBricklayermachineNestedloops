@@ -4,6 +4,6 @@
 * You can create patterns eg:
 <img width="998" height="414" alt="phpQFzaZr-3691535529" src="https://github.com/user-attachments/assets/d2021d0d-21b2-479c-81a0-8f0d482bb8f0" />
 * or
-  <img width="1024" height="813" alt="phpzambyw-3445908599" src="https://github.com/user-attachments/assets/cb70576a-d8b7-4b96-a243-ec4feb0e7588" />
+<img width="1024" height="813" alt="phpzambyw-3445908599" src="https://github.com/user-attachments/assets/cb70576a-d8b7-4b96-a243-ec4feb0e7588" />
 
 
